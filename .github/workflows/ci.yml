@@ -1,0 +1,32 @@
+name: Core Banking Labs CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-labs:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        lab:
+          - 01-high-concurrency-ledger
+          - 02-idempotent-payment-gateway
+          - 03-iso8583-tcp-simulator
+          - 04-agentic-payment-guardrail
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+
+      - name: Vet & Test with Race Detector
+        working-directory: 08-laboratuvar-ve-referans-kodlar/${{ matrix.lab }}
+        run: |
+          go vet ./...
+          go test -race -v -count=1 ./...
