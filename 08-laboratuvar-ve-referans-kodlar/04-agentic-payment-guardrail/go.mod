@@ -1,3 +1,3 @@
-module post-ai-core-banking/agentic-payment-guardrail
+module banking-engineering-mufredati/agentic-payment-guardrail
 
 go 1.22

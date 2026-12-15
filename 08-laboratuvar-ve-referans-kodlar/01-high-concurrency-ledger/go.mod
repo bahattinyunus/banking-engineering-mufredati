@@ -1,3 +1,3 @@
-module post-ai-core-banking/high-concurrency-ledger
+module banking-engineering-mufredati/high-concurrency-ledger
 
 go 1.22

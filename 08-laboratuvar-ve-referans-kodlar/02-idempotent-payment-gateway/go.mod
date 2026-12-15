@@ -1,3 +1,3 @@
-module post-ai-core-banking/idempotent-payment-gateway
+module banking-engineering-mufredati/idempotent-payment-gateway
 
 go 1.22
