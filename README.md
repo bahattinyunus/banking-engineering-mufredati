@@ -50,3 +50,10 @@ cd ../02-idempotent-payment-gateway && go test -race -v ./...
 cd ../03-iso8583-tcp-simulator && go test -race -v ./...
 cd ../04-agentic-payment-guardrail && go test -race -v ./...
 ```
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
