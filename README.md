@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 🏦 banking-engineering-mufredati — Banka Mühendisliği Müfredatı
 
 > **Bankacılıkta kod eskir, diller değişir, sunucular sanallaşır; ancak 1494'te Luca Pacioli'nin formüle ettiği çift taraflı muhasebe matematiği, veri tutarlılığı kanunları ve kriptografik güven asla değişmez.**
